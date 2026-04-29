@@ -1,0 +1,14 @@
+ultralytics
+opencv-python
+flask
+torch
+torchvision
+numpy
+pandas
+matplotlib
+pillow
+scipy
+seaborn
+requests
+tqdm
+pyyaml
